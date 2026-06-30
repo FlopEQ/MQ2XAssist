@@ -14,9 +14,3 @@
 ### Command Handling
 * `/xtarget id #id #slot` now reports invalid slot numbers instead of silently writing outside the valid XTarget range.
 * Unknown or passthrough `/xtarget` usage now falls back through a guarded original-command wrapper.
-
-### Build & Packaging
-* Added build wiring for the current local MQ source tree.
-* Verified Release x64 build.
-* Deployed the test DLL to `E:\MQ Builds\test-release\release\plugins`.
-
